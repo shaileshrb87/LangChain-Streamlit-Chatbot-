@@ -1,0 +1,26 @@
+# LangChain Projects 🚀
+
+This repository  project built using **LangChain**, demonstrating practical applications of LLMs with real-world integrations.
+
+---
+
+## 📌 Project
+
+### 1. LangChain + Streamlit Chatbot with SQL Integration 💬
+- Built an interactive chatbot with **LangChain** and **Streamlit**.  
+- Integrated a **SQL Agent** to query a **SQLite database** using natural language.  
+- Enables seamless **NL → SQL query conversion** for real-time database insights.  
+
+🔧 **Tech Stack:** Python, LangChain, Streamlit, SQLite  
+
+---
+
+## 🚀 How to Run  
+
+### Prerequisites  
+- Python 3.10+  
+- Install dependencies:  
+  ```bash
+  pip install -r requirements.txt
+
+
